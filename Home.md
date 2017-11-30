@@ -1,2 +1,4 @@
-![Alexa Amazon](http://gsmorigin.com/wp-content/uploads/2017/07/amazon-alexa-logo.png)
-Mina - An Alexa Skill that lets you play audiobooks available in the public domain. It is powered by LibriVox.
+<img height="100px" src="http://gsmorigin.com/wp-content/uploads/2017/07/amazon-alexa-logo.png"></img>
+
+Mina - An Alexa Skill that lets you play audiobooks available in the public domain. It is powered by <img height="20" src="https://images-na.ssl-images-amazon.com/images/I/51V4lp%2BXdyL.png"></img>
+ LibriVox.
