@@ -4,4 +4,4 @@ Mina - An Alexa Skill that lets you play audiobooks available in the public doma
  LibriVox. It lets you search for books, add them to your library, listen to them, pause, rewind and forward.
 
 [Presentation](http://google.com)
-[Video Pitch](http://google.com)
+[Video Pitch](https://drive.google.com/a/haseeb.co/file/d/1nCGWN295LQ-JDvbulE_kfIEXPCQ2W-JG/view?usp=sharing)
