@@ -1,4 +1,4 @@
-<img height="100px" src="https://drive.google.com/file/d/1Ut0GmLQx13Sm-L5b8HvYtOJW0q5HxD8q/view?usp=sharing"></img>
+<img height="100px" src="https://lh4.googleusercontent.com/hkVLgv-HzcwJBnxz4e_md7qYlUh0EptGZpHIl0J4Zz6i1v461LrGXqlRzlsSEjI1XtWa5u4wiYnVmcr_uR3Y=w1920-h849"></img>
 
 Mina - An Alexa Skill that lets you play audiobooks available in the public domain. It is powered by <img height="20" src="https://images-na.ssl-images-amazon.com/images/I/51V4lp%2BXdyL.png"></img>
  LibriVox. It lets you search for books, add them to your library, listen to them, pause, rewind and forward.
