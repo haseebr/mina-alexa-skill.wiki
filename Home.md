@@ -23,6 +23,8 @@ Control lights and other devices in the home (“Alexa, turn on the living room 
 Provide audio or text content for a customer’s flash briefing (“Alexa, give me my flash briefing”)
  
 
+https://imgur.com/gNeaTXi
+
 
 
 [Presentation](https://docs.google.com/presentation/d/1TVE2-siYPGtumyk_hIoEV1ZoRPp2hbf9tt_nugjauCI/edit)
