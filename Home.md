@@ -12,6 +12,16 @@ Nowadays people use Alexa to listen to their paid audiobooks.
 But paying for the subscriptions are always been a pain. In most of the cases people pay for the subscriptions but they hardly use them. There are lots of classic books in the public domain enough for the lifetime.
  
 So, here is our app “Mina” to make your life easier. It will play your audiobooks for you for free when it is time to relax. You just have to ask Mina to open one of your audiobooks up and just lay back and listen to the book you have been craving. To access them you do not need to have any subscriptions. It means that if you want to listen to “David Copperfield” then you just have to ask Mina and then lay back and have “Mina” open it for you.
+
+A brief introduction to Alexa Skills Kit:
+Alexa provides a set of built-in capabilities, referred to as skills. For example, Alexa’s abilities include playing music from multiple providers, answering questions, providing weather forecasts, and querying Wikipedia.
+
+The Alexa Skills Kit lets you teach Alexa new skills. Customers can access these new abilities by asking Alexa questions or making requests. You can build skills that provide users with many different types of abilities. For example, a skill might do any one of the following:
+
+Look up answers to specific questions (“Alexa, ask tide pooler for the high tide today in Seattle.”)
+Challenge the user with puzzles or games (“Alexa, play Jeopardy.”)
+Control lights and other devices in the home (“Alexa, turn on the living room lights.”)
+Provide audio or text content for a customer’s flash briefing (“Alexa, give me my flash briefing”)
  
 
 
