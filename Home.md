@@ -27,6 +27,10 @@ LibriVox is a group of worldwide volunteers who read and record public domain te
  
 # Gallary
 <img height="200px" src="https://i.imgur.com/gNeaTXi.jpg?1"></img>
+<img height="200px" src="https://i.imgur.com/OaTWgpw.jpg"></img>
+<img height="200px" src="https://i.imgur.com/9P4ohRH.jpg"></img>
+
+
 
 # Important documents links
 [Presentation](https://docs.google.com/presentation/d/1TVE2-siYPGtumyk_hIoEV1ZoRPp2hbf9tt_nugjauCI/edit)
