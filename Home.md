@@ -25,12 +25,10 @@ Provide audio or text content for a customer’s flash briefing (“Alexa, give 
 # A Brief Introduction to the LibriVox
 LibriVox is a group of worldwide volunteers who read and record public domain texts creating free public domain audiobooks for download from their website and other digital library hosting sites on the internet. It was founded in 2005 by Hugh McGuire to provide "Acoustical liberation of books in the public domain" and the LibriVox objective is "To make all books in the public domain available, for free, in audio format on the internet".
  
-![Hands On Images](https://i.imgur.com/gNeaTXi.jpg?1)
-<img height="80px" src="https://i.imgur.com/gNeaTXi.jpg?1"></img>
+# Gallary
+<img height="200px" src="https://i.imgur.com/gNeaTXi.jpg?1"></img>
 
-
-
-
+# Important documents links
 [Presentation](https://docs.google.com/presentation/d/1TVE2-siYPGtumyk_hIoEV1ZoRPp2hbf9tt_nugjauCI/edit)
 
 [Video Pitch](https://drive.google.com/a/haseeb.co/file/d/1nCGWN295LQ-JDvbulE_kfIEXPCQ2W-JG/view?usp=sharing)
