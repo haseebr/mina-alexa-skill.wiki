@@ -20,6 +20,9 @@ Challenge the user with puzzles or games (“Alexa, play Jeopardy.”)
 Control lights and other devices in the home (“Alexa, turn on the living room lights.”)
 Provide audio or text content for a customer’s flash briefing (“Alexa, give me my flash briefing”)
 
+# History of Alexa
+In November 2014, Amazon announced Alexa alongside Echo. Alexa was inspired by the computer voice and conversational system on board the starship Enterprise in science fiction TV series and movies, beginning with Star Trek TOS and Star Trek TNG. The name Alexa was chosen due to the fact that it has a hard consonant with the X and therefore could be recognized with higher precision. The name is also claimed to be reminiscent of the Library of Alexandria. In June 2015, Amazon announced Alexa Fund, a program that would invest in companies making voice control skills and technologies. The US$100M in funds has invested in companies including Ecobee, Orange Chef, Scout Alarm, Garageio, Toymail, MARA, and Mojio. In 2016 the Alexa Prize was announced to advance the technology
+
 # A Brief Introduction to the LibriVox
 LibriVox is a group of worldwide volunteers who read and record public domain texts creating free public domain audiobooks for download from their website and other digital library hosting sites on the internet. It was founded in 2005 by Hugh McGuire to provide "Acoustical liberation of books in the public domain" and the LibriVox objective is "To make all books in the public domain available, for free, in audio format on the internet".
  
