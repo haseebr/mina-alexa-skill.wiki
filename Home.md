@@ -4,13 +4,8 @@ _"Mina is an Alexa Skill that lets you play audiobooks available in the public d
 
 _“Alexa is an intelligent personal assistant developed by Amazon, made popular by the Amazon Echo and the Amazon Echo Dot devices developed by Amazon”_  
 # Mina
-Mina is an Alexa Skill that lets you play audiobooks available in the public domain. It is powered by <img height="20" src="https://images-na.ssl-images-amazon.com/images/I/51V4lp%2BXdyL.png"></img>
-LibriVox. It lets you search for books, add them to your library, listen to them, pause, rewind and forward.
+Talking to Alexa can help and make things organized easier, but it's definitely useful for more than just an interactive to-do list and search engine.Nowadays people use Alexa to listen to their paid audiobooks.
 
-Talking to Alexa can help and make things organized easier, but it's definitely useful for more than just an interactive to-do list and search engine.
- 
-Nowadays people use Alexa to listen to their paid audiobooks.
- 
 But paying for the subscriptions are always been a pain. In most of the cases people pay for the subscriptions but they hardly use them. There are lots of classic books in the public domain enough for the lifetime.
  
 So, here is our app “Mina” to make your life easier. It will play your audiobooks for you for free when it is time to relax. You just have to ask Mina to open one of your audiobooks up and just lay back and listen to the book you have been craving. To access them you do not need to have any subscriptions. It means that if you want to listen to “David Copperfield” then you just have to ask Mina and then lay back and have “Mina” open it for you.
