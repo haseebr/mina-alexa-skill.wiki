@@ -20,6 +20,15 @@ Challenge the user with puzzles or games (“Alexa, play Jeopardy.”)
 Control lights and other devices in the home (“Alexa, turn on the living room lights.”)
 Provide audio or text content for a customer’s flash briefing (“Alexa, give me my flash briefing”)
 
+# Components of a Custom Skill
+When designing and building a custom skill, you create the following:
+* A set of intents that represent actions that users can do with your skill. These intents represent the core functionality for your skill.
+* A set of sample utterances that specify the words and phrases users can say to invoke those intents. You map these utterances to your intents. This mapping forms the interaction model for the skill.
+* An invocation name that identifies the skill. The user includes this name when initiating a conversation with your skill.
+* If applicable, a set of images, audio files, and video files that you want to include in the skill. These must be stored on a publicly accessible site so that each item is accessible by a unique URL.
+* A cloud-based service that accepts these intents as structured requests and then acts upon them. This service must be accessible over the Internet. You provide an endpoint for your service when configuring the skill.
+* A configuration that brings all of the above together so that Alexa can route requests to the service for your skill.
+
 # History of Alexa
 In November 2014, Amazon announced Alexa alongside Echo. Alexa was inspired by the computer voice and conversational system on board the starship Enterprise in science fiction TV series and movies, beginning with Star Trek TOS and Star Trek TNG. The name Alexa was chosen due to the fact that it has a hard consonant with the X and therefore could be recognized with higher precision. The name is also claimed to be reminiscent of the Library of Alexandria. In June 2015, Amazon announced Alexa Fund, a program that would invest in companies making voice control skills and technologies. The US$100M in funds has invested in companies including Ecobee, Orange Chef, Scout Alarm, Garageio, Toymail, MARA, and Mojio. In 2016 the Alexa Prize was announced to advance the technology
 
